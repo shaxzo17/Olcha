@@ -8,3 +8,4 @@ urlpatterns = [
     path('products/category/<str:category_slug>/', ProductListAPIView.as_view()),
     path('products/<str:slug>/', ProductDetailAPIView.as_view()),
 ]
+
